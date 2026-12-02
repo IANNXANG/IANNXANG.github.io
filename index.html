@@ -1,10 +1,11 @@
 <!doctype html>
-<html>
+<html lang="en">
 
 <head>
 <title>Yang Zhou's Homepage</title>
 
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="keywords" content="Yang Zhou"> 
 <meta name="description" content="Yang Zhou's Homepage">
 <style>
@@ -46,6 +47,53 @@ a {
 
 a:hover {
 	border-bottom: 1px gray dotted;
+}
+
+.language-toolbar {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 0.5em;
+}
+
+.language-switch {
+    display: inline-flex;
+    gap: 3px;
+    padding: 3px;
+    border: 1px solid #dbe3ee;
+    border-radius: 9px;
+    background: #fff;
+    font-family: Helvetica, Arial, sans-serif;
+}
+
+.language-switch button {
+    min-height: 38px;
+    padding: 0.45em 0.9em;
+    border: 0;
+    border-radius: 6px;
+    background: transparent;
+    color: #626b78;
+    font: inherit;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.language-switch button[aria-pressed="true"] {
+    background: #eaf1fb;
+    color: #224b8d;
+    font-weight: bold;
+}
+
+.language-switch button:hover {
+    background: #f1f5fb;
+}
+
+.language-switch button:focus-visible {
+    outline: 2px solid #527bbd;
+    outline-offset: 2px;
+}
+
+html[lang="zh-CN"] body {
+    font-family: Georgia, "PingFang SC", "Microsoft YaHei", sans-serif;
 }
 
 h1 {
@@ -242,29 +290,67 @@ li {
     background: #eef3fa;
 }
 
+@media (max-width: 600px) {
+    h1 {
+        font-size: 1.7em;
+    }
+
+    .experience-row {
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: 0.35em 0.6em;
+    }
+
+    .experience-company {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    .experience-role {
+        grid-column: 1;
+        grid-row: 2;
+        font-size: 0.9em;
+    }
+
+    .experience-time {
+        grid-column: 2;
+        grid-row: 1 / span 2;
+        align-self: center;
+        max-width: 11em;
+        text-align: right;
+    }
+}
+
 </style>
 
 <script src="publications.js"></script>
+<script src="language.js" defer></script>
 </head>
 
 <body>
 
 <div id="layout-content" style="margin-top:25px">
 
+<div class="language-toolbar">
+    <div class="language-switch" role="group" aria-label="Language / 语言">
+        <button type="button" data-language="zh" lang="zh-CN" aria-pressed="false">中文</button>
+        <button type="button" data-language="en" lang="en" aria-pressed="true">English</button>
+    </div>
+</div>
+
 <table>
 	<tbody>
 		<tr>
 			<td width="75%">
 				<div id="toptitle">
-					<h1>Yang Zhou (周阳)</h1>
+					<h1 data-i18n="name">Yang Zhou (周阳)</h1>
 				</div>
 
                 <p>
-                    MEng in Software Engineering<br/>
-                    Zhejiang University<br/>
-                    <strong>Email:</strong> imzhouyang@zju.edu.cn<br/>
+                    <span data-i18n="degree">MEng in Software Engineering</span><br/>
+                    <span data-i18n="university">Zhejiang University</span><br/>
+                    <strong data-i18n="email">Email:</strong> imzhouyang@zju.edu.cn<br/>
 					<br/>
-                    <a href="https://scholar.google.com/citations?user=OheVO4gAAAAJ&hl=en">[Google Scholar]</a> <a href="https://github.com/IANNXANG">[GitHub]</a><br/>
+                    <a href="https://scholar.google.com/citations?user=OheVO4gAAAAJ&hl=en" data-i18n="scholar">[Google Scholar]</a> <a href="https://github.com/IANNXANG">[GitHub]</a><br/>
 			</p>
 			</td>
 			<td width="25%">
@@ -274,49 +360,49 @@ li {
 	</tbody>
 </table>
 
-<h2>Biography</h2> 
+<h2 data-i18n="biographyTitle">Biography</h2>
 
-<p>
+<p data-i18n="biography">
 I am a master's student in the Advanced Computing and Emerging Service (ACES) Laboratory at Zhejiang University, advised by <a href="https://caiyuxiang.github.io/" target="_blank">Yuxiang Cai</a> and <a href="https://liushunyu.github.io/" target="_blank">Shunyu Liu</a>. I received my B.Eng. in Communication Engineering from Zhejiang University of Technology in 2024.
 </p>
 
-<p>
+<p data-i18n="interests">
 My research interests include <strong>reinforcement learning</strong>, <strong>agentic LLMs</strong>, and <strong>embodied intelligence</strong>.
 </p>
 
-<p>
+<p data-i18n="contact">
 Please feel free to contact me if you are interested in my research :)
 </p>
 
-<h2>Work Experience</h2>
+<h2 data-i18n="experienceTitle">Work Experience</h2>
 <ul class="experience-list">
     <li class="experience-item">
         <div class="experience-row">
-            <span class="experience-company"><img class="experience-logo" src="assets/logos/zhuoyu.png" alt="" aria-hidden="true" />Zhuoyu Technology</span>
-            <span class="experience-role">Research Intern</span>
-            <span class="experience-time">Apr 2026 &ndash; Present</span>
+            <span class="experience-company"><img class="experience-logo" src="assets/logos/zhuoyu.png" alt="" aria-hidden="true" /><span data-i18n="zhuoyu">Zhuoyu Technology</span></span>
+            <span class="experience-role" data-i18n="intern">Research Intern</span>
+            <span class="experience-time" data-i18n="zhuoyuTime">Apr 2026 &ndash; Present</span>
         </div>
-        <p class="experience-description">Researching robot-use agents (RUA) and pretraining general-purpose multimodal embodied foundation models.</p>
+        <p class="experience-description" data-i18n="zhuoyuDescription">Researching robot-use agents (RUA) and pretraining general-purpose multimodal embodied foundation models.</p>
     </li>
     <li class="experience-item">
         <div class="experience-row">
-            <span class="experience-company"><img class="experience-logo" src="assets/logos/bytedance.png" alt="" aria-hidden="true" />ByteDance-Seed</span>
-            <span class="experience-role">Research Intern</span>
-            <span class="experience-time">Nov 2025 &ndash; Apr 2026</span>
+            <span class="experience-company"><img class="experience-logo" src="assets/logos/bytedance.png" alt="" aria-hidden="true" /><span data-i18n="bytedance">ByteDance-Seed</span></span>
+            <span class="experience-role" data-i18n="intern">Research Intern</span>
+            <span class="experience-time" data-i18n="bytedanceTime">Nov 2025 &ndash; Apr 2026</span>
         </div>
-        <p class="experience-description">Researching reward modeling, long-horizon agentic RL, context management, and credit assignment to improve Doubao's web search and DeepResearch capabilities.</p>
+        <p class="experience-description" data-i18n="bytedanceDescription">Researching reward modeling, long-horizon agentic RL, context management, and credit assignment to improve Doubao's web search and DeepResearch capabilities.</p>
     </li>
     <li class="experience-item">
         <div class="experience-row">
-            <span class="experience-company"><img class="experience-logo" src="assets/logos/li-auto.png" alt="" aria-hidden="true" />Li Auto</span>
-            <span class="experience-role">Research Intern</span>
-            <span class="experience-time">May 2025 &ndash; Nov 2025</span>
+            <span class="experience-company"><img class="experience-logo" src="assets/logos/li-auto.png" alt="" aria-hidden="true" /><span data-i18n="liAuto">Li Auto</span></span>
+            <span class="experience-role" data-i18n="intern">Research Intern</span>
+            <span class="experience-time" data-i18n="liAutoTime">May 2025 &ndash; Nov 2025</span>
         </div>
-        <p class="experience-description">Researching rubric-based evaluation and reinforcement learning for large language models.</p>
+        <p class="experience-description" data-i18n="liAutoDescription">Researching rubric-based evaluation and reinforcement learning for large language models.</p>
     </li>
 </ul>
 
-<h2>Publications</h2>
+<h2 data-i18n="publicationsTitle">Publications</h2>
 <ul id="publications-list">
 <!-- Publications will be loaded dynamically from publications.js -->
 </ul>
