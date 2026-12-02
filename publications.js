@@ -18,14 +18,14 @@ const publications = [
     {
         title: "REVEAL: A Rubric-Guided Agent for Explicit Evidence Sufficiency Verification in Long-Video Question Answering",
         authors: "Caijun Yan, Yang Zhou, Meixing Shi, Haoran Sun, Yichen Li, Yuxiang Cai, Yankai Jiang",
-        venue: "arXiv preprint arXiv:2608.08612, 2026",
+        venue: "AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>), 2027",
         arxiv: "https://arxiv.org/abs/2608.08612",
         image: "assets/publications/reveal.webp"
     },
     {
         title: "Deferred Exposure of Future Trajectories for Verifiable Reasoning in Autonomous Driving VLMs",
         authors: "Zixuan Huang, Yang Zhou, Kaixuan Wang, Guli Zhang, Hongyan Xie, Yakun Zhu, Hao Geng, Xiaozhi Chen, Yikun Ban, Deqing Wang",
-        venue: "arXiv preprint arXiv:2608.01755, 2026",
+        venue: "AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>), 2027",
         arxiv: "https://arxiv.org/abs/2608.01755",
         code: "https://github.com/hzx122/DEFT-RLVR",
         data: "https://huggingface.co/datasets/hzxllll/AD-MCQ",
@@ -34,7 +34,7 @@ const publications = [
     {
         title: "SpatialCLI: Learning to Reason With Spatial Tools, Then Without Them",
         authors: "Yang Zhou, Zixuan Huang, Sunzhu Li, Zhuo Yang, Chen Zhang, Shunian Chen, Caijun Yan, Jianyao Xu, Shunyu Liu, Weijie Fu, Peiliang Li, Xiaozhi Chen, Yuxiang Cai",
-        venue: "arXiv preprint arXiv:2607.27703, 2026",
+        venue: "AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>), 2027",
         arxiv: "https://arxiv.org/abs/2607.27703",
         code: "https://github.com/IANNXANG/SpatialCLI",
         data: "https://huggingface.co/datasets/ZYT-MFM/SpatialCLI-Data",
