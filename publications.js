@@ -3,6 +3,7 @@ const publications = [
         title: "LightDraft: Accelerating Masked Diffusion Image Editing with Look-Ahead Guidance",
         authors: "Feihong Yan, Weiyi Jiang, Shenkun Xu, Yun Qu, Shaoyu Liu, Qingyan Wei, Yicun Yang, Yang Zhou, Huiqi Li, Xiangyang Ji",
         venue: "International Conference on Learning Representations (<strong>ICLR</strong>), 2027",
+        openreview: "https://openreview.net/forum?id=XzlNiYoA7t",
         image: "assets/publications/lightdraft.webp"
     },
     {
@@ -124,12 +125,13 @@ function renderPublications() {
         // Highlight Yang Zhou's name with bold and underline
         const highlightedAuthors = pub.authors.replace(/Yang Zhou/g, '<strong><u>Yang Zhou</u></strong>');
         
-        const titleMarkup = pub.arxiv
-            ? `<a class="publication-title" href="${pub.arxiv}" target="_blank" rel="noopener"><strong>${pub.title}</strong></a>`
+        const paperUrl = pub.arxiv || pub.openreview;
+        const titleMarkup = paperUrl
+            ? `<a class="publication-title" href="${paperUrl}" target="_blank" rel="noopener"><strong>${pub.title}</strong></a>`
             : `<span class="publication-title"><strong>${pub.title}</strong></span>`;
 
         const imageMarkup = pub.image
-            ? `<a class="publication-figure-link" href="${pub.arxiv || pub.image}" target="_blank" rel="noopener" aria-label="View ${pub.title}">
+            ? `<a class="publication-figure-link" href="${paperUrl || pub.image}" target="_blank" rel="noopener" aria-label="View ${pub.title}">
                     <img class="publication-figure" src="${pub.image}" alt="Method overview for ${pub.title}" loading="lazy" decoding="async" />
                </a>`
             : '';
@@ -143,15 +145,12 @@ function renderPublications() {
                     <div class="publication-venue">${pub.venue}</div>
                 `;
         
-        // Add links in the format [arXiv] [Code] or [Paper] [arXiv] [Code]
         const links = [];
-        
-        // Check if it's a published paper (not arXiv preprint)
-        if (!pub.venue.includes('arXiv preprint')) {
-            // For published papers, we could add a [Paper] link if we had the official paper URL
-            // For now, we'll use arXiv as the main link
+
+        if (pub.openreview) {
+            links.push(`<a class="publication-link" href="${pub.openreview}" target="_blank" rel="noopener">OpenReview</a>`);
         }
-        
+
         if (pub.arxiv) {
             links.push(`<a class="publication-link" href="${pub.arxiv}" target="_blank" rel="noopener">arXiv</a>`);
         }
