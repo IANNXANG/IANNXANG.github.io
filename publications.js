@@ -1,5 +1,19 @@
 const publications = [
     {
+        title: "LightDraft: Accelerating Masked Diffusion Image Editing with Look-Ahead Guidance",
+        authors: "Feihong Yan, Weiyi Jiang, Shenkun Xu, Yun Qu, Shaoyu Liu, Qingyan Wei, Yicun Yang, Yang Zhou, Huiqi Li, Xiangyang Ji",
+        venue: "International Conference on Learning Representations (<strong>ICLR</strong>), 2027",
+        image: "assets/publications/lightdraft.webp"
+    },
+    {
+        title: "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
+        authors: "Yang Zhou, Zixuan Huang, Sunzhu Li, Guiyong Zheng, Zhimin Yang, Zhengyang Cai, Yongqiang He, Shunyu Liu, Peiliang Li, Kaixuan Wang, Xiaozhi Chen, Yuxiang Cai",
+        venue: "arXiv preprint arXiv:2612.30215, 2026",
+        arxiv: "https://arxiv.org/abs/2612.30215",
+        code: "https://github.com/ZYT-AIM/WorldWalker",
+        image: "assets/publications/worldwalker.webp"
+    },
+    {
         title: "ZeroVLN: Learning to Navigate without Supervised Fine-Tuning of the VLM Brain",
         authors: "Zixuan Huang, Yang Zhou, Guli Zhang, Sunzhu Li, Hongyan Xie, Zehao Chen, Fuzhen Zhuang, Kaixuan Wang, Xiaozhi Chen, Yikun Ban, Deqing Wang",
         venue: "arXiv preprint arXiv:2611.26414, 2026",
