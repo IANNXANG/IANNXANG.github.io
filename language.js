@@ -18,7 +18,7 @@
         bytedanceTime: '2025 年 11 月 — 2026 年 4 月',
         liAutoTime: '2025 年 5 月 — 2025 年 11 月',
         zhuoyuDescription: '从事机器人智能体（RUA）的探索性研究，以及通用多模态具身基座模型的预训练。',
-        bytedanceDescription: '从事奖励建模、长程 Agentic RL、上下文管理与信用分配等研究，并提升豆包联网搜索与 DeepResearch 的能力。',
+        bytedanceDescription: '从事奖励建模与长程 Agentic RL 等研究，并提升豆包联网搜索与 DeepResearch 的能力。',
         liAutoDescription: '从事基于 Rubric 的大语言模型评估与强化学习训练研究。',
         publicationsTitle: '论文发表'
     };
