@@ -1,7 +1,7 @@
 const publications = [
     {
         title: "ZYT-MoBoT-0.5: A Generalist Robot Mobility System",
-        authors: "ZYT AI Team: Chuangxin Yuan, Fan Zhou, Guiyong Zheng, Guli Zhang, Hanpeng Zhao, Hao Jiang, Jiajun Fan, Jianyao Xu, Jinyi Shao, Kai Liang, Kunpeng Qiu, Lintao Liu, Sunzhu Li, Yang Zhou, Yifei Liao, Yingye Xin, Yujie Wu, Zekang Chen, Chengkun Yang, Di Xiu, Dunbo Ning, Fei Xu, Hongfei Li, Jiajing Su, Jianming Li, Jinan Kang, Jinxiang Qian, Jinyao Zhu, Ke Zhuang, Li Tang, Quan Chen, Tianlin Hui, Wansheng Yang, Wenping Chen, Yaonan Fei, Yongqiang He, Zhaoyuan Zou, Zheng Wang, Zhengyang Cai, Zhikai Zhuang, Zhimin Yang, Zixuan Huang, ChihChung Chou, Zichao Guo, Kaixuan Wang, Xiaozhi Chen",
+        authors: "ZYT AI Team",
         venue: "arXiv preprint arXiv:2612.50262, 2026",
         arxiv: "https://arxiv.org/abs/2612.50262",
         project: "https://zyt-aim.github.io/ZYT-MoBoT-0.5/",
