@@ -1,5 +1,13 @@
 const publications = [
     {
+        title: "ZYT-MoBoT-0.5: A Generalist Robot Mobility System",
+        authors: "ZYT AI Team: Chuangxin Yuan, Fan Zhou, Guiyong Zheng, Guli Zhang, Hanpeng Zhao, Hao Jiang, Jiajun Fan, Jianyao Xu, Jinyi Shao, Kai Liang, Kunpeng Qiu, Lintao Liu, Sunzhu Li, Yang Zhou, Yifei Liao, Yingye Xin, Yujie Wu, Zekang Chen, Chengkun Yang, Di Xiu, Dunbo Ning, Fei Xu, Hongfei Li, Jiajing Su, Jianming Li, Jinan Kang, Jinxiang Qian, Jinyao Zhu, Ke Zhuang, Li Tang, Quan Chen, Tianlin Hui, Wansheng Yang, Wenping Chen, Yaonan Fei, Yongqiang He, Zhaoyuan Zou, Zheng Wang, Zhengyang Cai, Zhikai Zhuang, Zhimin Yang, Zixuan Huang, ChihChung Chou, Zichao Guo, Kaixuan Wang, Xiaozhi Chen",
+        venue: "arXiv preprint arXiv:2612.50262, 2026",
+        arxiv: "https://arxiv.org/abs/2612.50262",
+        project: "https://zyt-aim.github.io/ZYT-MoBoT-0.5/",
+        image: "assets/publications/zyt-mobot-0.5.webp"
+    },
+    {
         title: "LightDraft: Accelerating Masked Diffusion Image Editing with Look-Ahead Guidance",
         authors: "Feihong Yan, Weiyi Jiang, Shenkun Xu, Yun Qu, Shaoyu Liu, Qingyan Wei, Yicun Yang, Yang Zhou, Huiqi Li, Xiangyang Ji",
         venue: "International Conference on Learning Representations (<strong>ICLR</strong>), 2027",
@@ -155,6 +163,10 @@ function renderPublications() {
             links.push(`<a class="publication-link" href="${pub.arxiv}" target="_blank" rel="noopener">arXiv</a>`);
         }
         
+        if (pub.project) {
+            links.push(`<a class="publication-link" href="${pub.project}" target="_blank" rel="noopener">Project Page</a>`);
+        }
+
         if (pub.code) {
             links.push(`<a class="publication-link" href="${pub.code}" target="_blank" rel="noopener">Code</a>`);
         }
